@@ -1,0 +1,4 @@
+ReportDate	Metric	Value
+2026-04-28	CPU_Usage	45.2
+2026-04-28	Memory_Usage	78.5
+2026-04-29	Disk_Space	89.1

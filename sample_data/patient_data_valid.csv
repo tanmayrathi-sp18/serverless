@@ -1,0 +1,4 @@
+Name,Age,Address,Diagnosis,Status
+John Doe,45,123 Main St,Hypertension,ACTIVE
+Jane Smith,32,456 Oak Ave,,INACTIVE
+Bob Johnson,65,,Diabetes,DISCHARGED

@@ -1,0 +1,5 @@
+Name,Age,Address,Diagnosis,Status
+Alice Brown,28,789 Pine Rd,Healthy,ACTIVE
+Charlie Davis,not_a_number,123 Elm St,Flu,ACTIVE
+Eve White,-5,,Asthma,UNKNOWN_STATUS
+Frank Black,50,321 Cedar Ln,COVID-19,DISCHARGED

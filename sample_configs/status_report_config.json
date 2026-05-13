@@ -1,0 +1,30 @@
+{
+  "file_config": {
+    "delimiter": "\t",
+    "has_header": true,
+    "encoding": "utf-8",
+    "expected_column_count": 3
+  },
+  "field_config": [
+    {
+      "field_name": "ReportDate",
+      "field_position": 0,
+      "data_type": "DATE",
+      "date_format": "%Y-%m-%d",
+      "nullable": false
+    },
+    {
+      "field_name": "Metric",
+      "field_position": 1,
+      "data_type": "STRING",
+      "nullable": false,
+      "max_length": 50
+    },
+    {
+      "field_name": "Value",
+      "field_position": 2,
+      "data_type": "FLOAT",
+      "nullable": false
+    }
+  ]
+}
